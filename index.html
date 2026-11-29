@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GreenGuard – Dein smarter Pflanzen- & Kräuter-Begleiter</title>
-  <meta name="description" content="GreenGuard: Umtopf- & Erd-Rechner, 9:16 Pflanzen-Loopwall, Mini-Kräutergarten für Küche & Balkon sowie schnelle Erste Hilfe." />
+  <meta name="description" content="GreenGuard: 9:16 Pflanzen-Loopwall, Die gemeinsame Pflanze für 2 Personen & Familie, Mini-Kräutergarten und Umtopf-Rechner." />
   <style>
     :root {
       --bg-main: #0c120f;
@@ -14,7 +14,6 @@
       --border-soft: rgba(134, 239, 172, 0.16);
       --border-strong: rgba(74, 222, 128, 0.45);
       --accent-green: #4ade80;
-      --accent-green-dark: #16a34a;
       --accent-warm: #fbbf24;
       --accent-alert: #f87171;
       --text-main: #f1f5f9;
@@ -58,8 +57,8 @@
     .topbar {
       position: sticky;
       top: 0;
-      z-index: 40;
-      background: rgba(12, 18, 15, 0.88);
+      z-index: 50;
+      background: rgba(12, 18, 15, 0.92);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-soft);
     }
@@ -68,8 +67,8 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.8rem;
-      padding: 0.85rem 0;
+      gap: 0.7rem;
+      padding: 0.8rem 0;
       flex-wrap: wrap;
     }
 
@@ -79,7 +78,6 @@
       gap: 0.55rem;
       font-weight: 700;
       font-size: 1.15rem;
-      letter-spacing: 0.02em;
     }
 
     .brand-dot {
@@ -89,23 +87,18 @@
       background: var(--accent-green);
       box-shadow: 0 0 12px var(--accent-green);
     }
-        <a href="#notfall">Erste Hilfe</a>
-        <a href="https://www.tiktok.com/@greenguard_official" target="_blank" rel="noopener">@greenguard_official</a>
-        <button id="langToggle" class="btn-secondary" type="button" style="padding:0.35rem 0.85rem; font-size:0.82rem;">
-          🌐 EN
-        </button>
-      </nav>
-    
+
     .nav-links {
       display: flex;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 0.5rem;
+      gap: 0.45rem;
     }
 
     .nav-links a {
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       color: var(--text-muted);
-      padding: 0.38rem 0.78rem;
+      padding: 0.36rem 0.72rem;
       border-radius: 999px;
       border: 1px solid transparent;
       transition: all 0.2s ease;
@@ -116,24 +109,30 @@
       background: var(--bg-card);
       border-color: var(--border-soft);
     }
-<nav class="nav-links" style="display:flex; align-items:center; flex-wrap:wrap; gap:0.5rem;">
-  <a href="#loopwall">9:16 Loopwall</a>
-  <a href="#kraeutergarten">Mini-Kräutergarten</a>
-  <a href="#erdrechner">Umtopf-Rechner</a>
-  <a href="#notfall">Erste Hilfe</a>
-  <a href="https://www.tiktok.com/@greenguard_official" target="_blank" rel="noopener">@greenguard_official</a>
-  <button
-    id="langToggle"
-    type="button"
-    style="display:inline-flex; align-items:center; gap:0.3rem; padding:0.38rem 0.85rem; border-radius:999px; border:1px solid #4ade80; background:#18231e; color:#4ade80; font-weight:700; font-size:0.82rem; cursor:pointer;"
-  >
-    🌐 EN
-  </button>
-</nav>
-    
+
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.38rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--accent-green);
+      background: rgba(74, 222, 128, 0.16);
+      color: var(--accent-green);
+      font-weight: 700;
+      font-size: 0.82rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover {
+      background: var(--accent-green);
+      color: #07130c;
+    }
+
     /* Hero */
     .hero {
-      padding: 3rem 0 2.2rem;
+      padding: 2.8rem 0 2rem;
       text-align: center;
     }
 
@@ -141,7 +140,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.45rem;
-      font-size: 0.74rem;
+      font-size: 0.73rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--accent-green);
@@ -149,20 +148,20 @@
       border: 1px solid var(--border-soft);
       padding: 0.32rem 0.85rem;
       border-radius: 999px;
-      margin-bottom: 0.9rem;
-    }
-
-    .hero h1 {
-      font-size: clamp(1.85rem, 4.2vw, 2.85rem);
-      line-height: 1.18;
       margin-bottom: 0.85rem;
     }
 
+    .hero h1 {
+      font-size: clamp(1.8rem, 4.2vw, 2.8rem);
+      line-height: 1.18;
+      margin-bottom: 0.8rem;
+    }
+
     .hero p {
-      max-width: 660px;
-      margin: 0 auto 1.4rem;
+      max-width: 670px;
+      margin: 0 auto 1.35rem;
       color: var(--text-muted);
-      font-size: 1rem;
+      font-size: 0.98rem;
     }
 
     .hero-actions {
@@ -172,14 +171,14 @@
       gap: 0.75rem;
     }
 
-      .btn-primary, .btn-secondary {
-      padding: 0.72rem 1.25rem;
+    .btn-primary, .btn-secondary {
+      padding: 0.7rem 1.2rem;
       border-radius: 999px;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       cursor: pointer;
       border: 1px solid transparent;
-      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
     }
 
     .btn-primary {
@@ -202,36 +201,35 @@
       border-color: var(--accent-green);
     }
 
-    /* Sektionen allgemein */
+    /* Sektionen */
     section.block {
-      padding: 2.6rem 0;
+      padding: 2.5rem 0;
       border-top: 1px solid var(--border-soft);
     }
 
     .section-head {
       text-align: center;
-      margin-bottom: 1.7rem;
+      margin-bottom: 1.65rem;
     }
 
     .section-head h2 {
-      font-size: clamp(1.45rem, 3vw, 2rem);
+      font-size: clamp(1.42rem, 3vw, 1.95rem);
       margin-top: 0.35rem;
     }
 
     .section-head p {
       color: var(--text-muted);
-      max-width: 620px;
+      max-width: 640px;
       margin: 0.45rem auto 0;
-      font-size: 0.94rem;
+      font-size: 0.93rem;
     }
 
-    /* Filter & Tabs */
     .tab-row {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
       gap: 0.5rem;
-      margin-bottom: 1.6rem;
+      margin-bottom: 1.5rem;
     }
 
     .tab-btn {
@@ -240,7 +238,7 @@
       border: 1px solid var(--border-soft);
       padding: 0.48rem 1rem;
       border-radius: 999px;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       cursor: pointer;
       transition: all 0.2s ease;
     }
@@ -251,11 +249,11 @@
       border-color: var(--accent-green);
     }
 
-    /* Loopwall Grid (9:16) */
+    /* Loopwall 9:16 Grid */
     .loopwall-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-      gap: 1.15rem;
+      grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+      gap: 1.1rem;
     }
 
     .loop-card {
@@ -288,22 +286,21 @@
       object-fit: cover;
       display: block;
     }
-
-    .sound-badge {
+  .sound-badge {
       position: absolute;
       bottom: 10px;
       right: 10px;
-      background: rgba(12, 18, 15, 0.84);
+      background: rgba(12, 18, 15, 0.85);
       color: var(--text-main);
       border: 1px solid var(--border-soft);
       border-radius: 999px;
-      padding: 0.3rem 0.68rem;
+      padding: 0.28rem 0.65rem;
       font-size: 0.74rem;
       pointer-events: none;
     }
 
     .loop-body {
-      padding: 0.95rem;
+      padding: 0.92rem;
       display: flex;
       flex-direction: column;
       gap: 0.35rem;
@@ -311,25 +308,132 @@
     }
 
     .loop-tag {
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       font-weight: 600;
       color: var(--accent-warm);
     }
 
     .loop-body h3 {
-      font-size: 1rem;
+      font-size: 0.98rem;
       line-height: 1.3;
     }
 
     .loop-body p {
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       color: var(--text-muted);
     }
-           /* Mini-Kräutergarten Layout */
+        /* Gemeinsame Pflanze (2 Personen & Familie) */
+    .shared-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 1.35rem;
+      align-items: start;
+    }
+
+    @media (max-width: 840px) {
+      .shared-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .duo-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    .duo-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 0.9rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .duo-card.active {
+      background: var(--bg-elevated);
+      border-color: var(--accent-green);
+      box-shadow: 0 0 0 1px var(--accent-green);
+    }
+
+    .duo-card h4 {
+      font-size: 0.96rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .duo-card p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .experiment-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+    }
+
+    .experiment-box label {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .experiment-box select {
+      width: 100%;
+      background: var(--bg-elevated);
+      color: var(--text-main);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 0.6rem 0.75rem;
+      font-size: 0.9rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .seed-note {
+      font-size: 0.83rem;
+      color: var(--accent-warm);
+      background: rgba(251, 191, 36, 0.08);
+      border: 1px solid rgba(251, 191, 36, 0.28);
+      padding: 0.7rem 0.8rem;
+      border-radius: 10px;
+    }
+
+    .shared-story-card, .blueprint-box, .calc-card, .sos-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .ritual-list {
+      list-style: none;
+      display: grid;
+      gap: 0.5rem;
+      margin: 0.85rem 0;
+    }
+
+    .ritual-list li {
+      background: var(--bg-card);
+      padding: 0.6rem 0.8rem;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .ritual-list li strong {
+      color: var(--text-main);
+    }
+
+    /* Mini-Kräutergarten */
     .herb-grid-layout {
       display: grid;
       grid-template-columns: 1.25fr 1fr;
-      gap: 1.4rem;
+      gap: 1.35rem;
       align-items: start;
     }
 
@@ -354,10 +458,6 @@
       transition: all 0.2s ease;
     }
 
-    .herb-card:hover {
-      border-color: var(--border-strong);
-    }
-
     .herb-card.selected {
       background: var(--bg-elevated);
       border-color: var(--accent-green);
@@ -365,7 +465,7 @@
     }
 
     .herb-card h4 {
-      font-size: 1rem;
+      font-size: 0.98rem;
       margin-bottom: 0.2rem;
     }
 
@@ -389,26 +489,18 @@
       color: var(--accent-green);
     }
 
-    .blueprint-box, .calc-card, .sos-card {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-lg);
-      padding: 1.3rem;
-      box-shadow: var(--shadow-card);
-    }
-
     .selected-herbs-list {
       list-style: none;
       display: grid;
       gap: 0.45rem;
-      margin: 0.9rem 0;
+      margin: 0.85rem 0;
     }
 
     .selected-herbs-list li {
       background: var(--bg-card);
       padding: 0.55rem 0.8rem;
       border-radius: 10px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       display: flex;
       justify-content: space-between;
       gap: 0.5rem;
@@ -451,11 +543,11 @@
       margin-bottom: 0.15rem;
     }
 
-    /* Umtopf- & Erd-Rechner */
+    /* Rechner & Erste Hilfe */
     .calc-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 1.4rem;
+      gap: 1.35rem;
     }
 
     @media (max-width: 780px) {
@@ -465,7 +557,7 @@
     }
 
     .field-group {
-      margin-bottom: 0.95rem;
+      margin-bottom: 0.9rem;
     }
 
     .field-group label {
@@ -482,24 +574,23 @@
       border: 1px solid var(--border-soft);
       border-radius: 10px;
       padding: 0.65rem 0.8rem;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
     }
 
     .result-highlight {
       background: var(--bg-card);
       border: 1px solid var(--border-strong);
       border-radius: 12px;
-      padding: 1rem;
-      margin-top: 0.7rem;
+      padding: 0.95rem;
+      margin-top: 0.65rem;
     }
 
     .result-highlight strong {
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       color: var(--accent-green);
       display: block;
     }
 
-    /* Erste Hilfe & Affiliate */
     .sos-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -518,8 +609,8 @@
     }
 
     .affiliate-note {
-      margin-top: 1rem;
-      padding-top: 0.85rem;
+      margin-top: 0.95rem;
+      padding-top: 0.8rem;
       border-top: 1px solid var(--border-soft);
       font-size: 0.8rem;
       color: var(--text-muted);
@@ -527,7 +618,7 @@
 
     .affiliate-link {
       display: inline-block;
-      margin-top: 0.45rem;
+      margin-top: 0.4rem;
       color: var(--accent-green);
       font-weight: 600;
     }
@@ -549,26 +640,27 @@
         <span class="brand-dot"></span>
         <span>GreenGuard</span>
       </a>
-      <nav class="nav-links">
-        <a href="#loopwall">9:16 Loopwall</a>
-        <a href="#kraeutergarten">Mini-Kräutergarten</a>
-        <a href="#erdrechner">Umtopf-Rechner</a>
-        <a href="#notfall">Erste Hilfe</a>
+      <nav class="nav-links" id="mainNav">
+        <a href="#loopwall" data-i18n="navLoops">9:16 Loopwall</a>
+        <a href="#sharedPlant" data-i18n="navShared">Gemeinsame Pflanze</a>
+        <a href="#kraeutergarten" data-i18n="navHerbs">Mini-Kräutergarten</a>
+        <a href="#erdrechner" data-i18n="navCalc">Umtopf-Rechner</a>
+        <a href="#notfall" data-i18n="navSos">Erste Hilfe</a>
         <a href="https://www.tiktok.com/@greenguard_official" target="_blank" rel="noopener">@greenguard_official</a>
+        <button type="button" id="langToggle" class="lang-btn">🌐 EN</button>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero">
       <div class="container">
-        <span class="pill-badge">Ruhige Pflege · Frische Ernte · @greenguard_official</span>
-        <h1>Dein grünes Zuhause – einfach, duftend &amp; ohne Rätselraten</h1>
-        <p>Entdecke kompakte 10-Sekunden-Video-Loops, baue dir deinen eigenen Mini-Kräutergarten für Küche und Balkon und berechne in Sekunden dein exaktes Erd- und Drainage-Volumen.</p>
+        <span class="pill-badge" data-i18n="heroBadge">Ruhige Pflege · Frische Ernte · @greenguard_official</span>
+        <h1 data-i18n="heroTitle">Dein grünes Zuhause – einfach, duftend &amp; ohne Rätselraten</h1>
+        <p data-i18n="heroDesc">Entdecke 9:16-Video-Loops, starte eine gemeinsame Pflanze mit Familie oder Freunden, baue deinen Mini-Kräutergarten und berechne sofort dein Erd-Volumen.</p>
         <div class="hero-actions">
-          <a href="#loopwall" class="btn-primary">Video-Loops ansehen</a>
-          <a href="#kraeutergarten" class="btn-secondary">Kräutergarten planen</a>
+          <a href="#sharedPlant" class="btn-primary" data-i18n="ctaShared">Gemeinsame Pflanze starten</a>
+          <a href="#loopwall" class="btn-secondary" data-i18n="ctaLoops">Video-Loops ansehen</a>
         </div>
       </div>
     </section>
@@ -577,53 +669,75 @@
     <section id="loopwall" class="block">
       <div class="container">
         <div class="section-head">
-          <span class="pill-badge">LOOPWALL TECHNIK · 9:16</span>
-          <h2>Pflanzenwissen in ruhigen Video-Loops</h2>
-          <p>Alle Videos laufen stumm im sanften Loop – tippe auf einen Clip, um den Ton einzuschalten.</p>
+          <span class="pill-badge" data-i18n="loopBadge">LOOPWALL TECHNIK · 9:16</span>
+          <h2 data-i18n="loopTitle">Pflanzenwissen in ruhigen Video-Loops</h2>
+          <p data-i18n="loopDesc">Alle Videos laufen stumm im sanften Loop – tippe auf einen Clip, um den Ton einzuschalten.</p>
         </div>
-
         <div class="tab-row" id="videoFilters">
-          <button class="tab-btn active" data-filter="all">Alle Videos (8)</button>
-          <button class="tab-btn" data-filter="kraeuter">Kräuter &amp; Balkon</button>
-          <button class="tab-btn" data-filter="rechner">Umtopfen &amp; Standort</button>
-          <button class="tab-btn" data-filter="notfall">Notfall &amp; Urlaub</button>
+          <button class="tab-btn active" data-filter="all" data-i18n="filterAll">Alle Videos (8)</button>
+          <button class="tab-btn" data-filter="kraeuter" data-i18n="filterHerbs">Kräuter &amp; Balkon</button>
+          <button class="tab-btn" data-filter="rechner" data-i18n="filterCalc">Umtopfen &amp; Standort</button>
+          <button class="tab-btn" data-filter="notfall" data-i18n="filterSos">Notfall &amp; Urlaub</button>
         </div>
-
         <div class="loopwall-grid" id="loopwallGrid"></div>
       </div>
     </section>
 
-    <!-- 2. MINI-KRÄUTERGARTEN -->
+    <!-- 2. GEMEINSAME PFLANZE -->
+    <section id="sharedPlant" class="block">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill-badge" data-i18n="sharedBadge">VERBINDUNG &amp; VORLEBEN</span>
+          <h2 data-i18n="sharedTitle">Die gemeinsame Pflanze: Zusammen wachsen &amp; achten</h2>
+          <p data-i18n="sharedDesc">Für zwei Menschen, Familie, Freunde oder Besuch – gemeinsam pflegen, bewundern und Kindern vorleben, wie wertvoll der achtsame Umgang mit der Natur ist.</p>
+        </div>
+
+        <div class="shared-grid">
+          <div>
+            <div class="duo-options" id="duoOptions"></div>
+            <div class="experiment-box">
+              <label for="seedExperimentSelect" data-i18n="seedLabel">Samen-Experiment (zwei Samen gemischt ausprobieren):</label>
+              <select id="seedExperimentSelect">
+                <option value="basil_mint">Basilikum + Schnittlauch (Küchen-Duft-Test)</option>
+                <option value="sun_marigold">Sonnenblume + Ringelblume (Farben- &amp; Wachstums-Test)</option>
+                <option value="tomato_basil">Cocktailtomate + Basilikum (Klassiker-Test)</option>
+              </select>
+              <div class="seed-note" id="seedExperimentNote"></div>
+            </div>
+          </div>
+
+          <aside class="shared-story-card" id="sharedStoryCard"></aside>
+        </div>
+      </div>
+    </section>
+        <!-- 3. MINI-KRÄUTERGARTEN -->
     <section id="kraeutergarten" class="block">
       <div class="container">
         <div class="section-head">
-          <span class="pill-badge">DER TRAUM JEDES KOCHS</span>
-          <h2>Dein Mini-Kräutergarten: Küche &amp; Balkon</h2>
-          <p>Frische Düfte, eigene Ernte beim Kochen und der richtige Schnitt-Trick, damit deine Kräuter immer buschiger nachwachsen.</p>
+          <span class="pill-badge" data-i18n="herbBadge">DER TRAUM JEDES KOCHS</span>
+          <h2 data-i18n="herbTitle">Dein Mini-Kräutergarten: Küche &amp; Balkon</h2>
+          <p data-i18n="herbDesc">Frische Düfte, eigene Ernte beim Kochen und der richtige Schnitt-Trick, damit deine Kräuter immer buschiger nachwachsen.</p>
         </div>
 
         <div class="tab-row" id="spotTabs">
-          <button class="tab-btn active" data-spot="kueche">🍳 Fensterbank &amp; Küche</button>
-          <button class="tab-btn" data-spot="balkon">☀️ Balkon &amp; Terrasse</button>
+          <button class="tab-btn active" data-spot="kueche" data-i18n="spotKitchen">🍳 Fensterbank &amp; Küche</button>
+          <button class="tab-btn" data-spot="balkon" data-i18n="spotBalcony">☀️ Balkon &amp; Terrasse</button>
         </div>
 
         <div class="herb-grid-layout">
           <div class="herb-cards" id="herbCards"></div>
 
           <aside class="blueprint-box">
-            <h3>Dein persönlicher Bauplan</h3>
-            <p style="font-size:0.84rem; color:var(--text-muted); margin-top:0.25rem;">Wähle bis zu 4 Kräuter links aus:</p>
+            <h3 data-i18n="blueprintTitle">Dein persönlicher Bauplan</h3>
+            <p style="font-size:0.84rem; color:var(--text-muted); margin-top:0.25rem;" data-i18n="blueprintHint">Wähle bis zu 4 Kräuter links aus:</p>
             <ul class="selected-herbs-list" id="selectedHerbsList"></ul>
-
             <div class="warning-banner" id="companionWarning"></div>
-
             <div class="metrics-row" id="herbMetrics"></div>
 
             <div class="affiliate-note">
-              <strong>Transparenter Hinweis (Affiliate · Tag: greenguard21):</strong><br />
-              Für kräftige Wurzeln empfehlen wir Töpfe mit Abzugsloch, Blähton-Drainage und torffreie Bio-Kräutererde.
-              <br />
-              <a class="affiliate-link" href="https://www.amazon.de/s?k=kraeutertopf+set+drainage+bio+kraeutererde&tag=greenguard21" target="_blank" rel="noopener sponsored">
+              <strong data-i18n="affLabel">Transparenter Hinweis (Affiliate · Tag: greenguard21):</strong><br />
+              <span data-i18n="herbAffText">Für kräftige Wurzeln empfehlen wir Töpfe mit Abzugsloch, Blähton-Drainage und torffreie Bio-Kräutererde.</span><br />
+              <a class="affiliate-link" href="https://www.amazon.de/s?k=kraeutertopf+set+drainage+bio+kraeutererde&tag=greenguard21" target="_blank" rel="noopener sponsored" data-i18n="herbAffLink">
                 Passendes Kräuter-Starter-Setup ansehen →
               </a>
             </div>
@@ -631,27 +745,28 @@
         </div>
       </div>
     </section>
-        <!-- 3. UMTOPF- & ERD-RECHNER -->
+
+    <!-- 4. UMTOPF- & ERD-RECHNER -->
     <section id="erdrechner" class="block">
       <div class="container">
         <div class="section-head">
-          <span class="pill-badge">RECHNER #1 · ERDE &amp; DRAINAGE</span>
-          <h2>Umtopf- &amp; Erd-Rechner</h2>
-          <p>Nach rund einem Jahr ist Topferde oft ausgelaugt. Berechne hier sofort Erde und Blähton für deinen neuen Topf.</p>
+          <span class="pill-badge" data-i18n="calcBadge">RECHNER #1 · ERDE &amp; DRAINAGE</span>
+          <h2 data-i18n="calcTitle">Umtopf- &amp; Erd-Rechner</h2>
+          <p data-i18n="calcDesc">Nach rund einem Jahr ist Topferde oft ausgelaugt. Berechne hier sofort Erde und Blähton für deinen neuen Topf.</p>
         </div>
 
         <div class="calc-grid">
           <div class="calc-card">
             <div class="field-group">
-              <label for="potDiameter">Neuer Topfdurchmesser oben (in cm)</label>
+              <label for="potDiameter" data-i18n="potDiameterLabel">Neuer Topfdurchmesser oben (in cm)</label>
               <input type="number" id="potDiameter" value="20" min="8" max="80" />
             </div>
             <div class="field-group">
-              <label for="potHeight">Topfhöhe (in cm)</label>
+              <label for="potHeight" data-i18n="potHeightLabel">Topfhöhe (in cm)</label>
               <input type="number" id="potHeight" value="18" min="8" max="80" />
             </div>
             <div class="field-group">
-              <label for="plantType">Pflanzenart</label>
+              <label for="plantType" data-i18n="plantTypeLabel">Pflanzenart</label>
               <select id="plantType">
                 <option value="herbs">Kräuter &amp; Basilikum (2 cm Drainage)</option>
                 <option value="tomato">Tomaten &amp; Balkongemüse (3 cm Drainage)</option>
@@ -661,17 +776,17 @@
           </div>
 
           <div class="calc-card">
-            <h3>Dein Ergebnis</h3>
+            <h3 data-i18n="resultTitle">Dein Ergebnis</h3>
             <div class="result-highlight">
               <strong id="soilResult">4,3 Liter frische Erde</strong>
               <span id="drainageResult" style="font-size:0.86rem; color:var(--text-muted);">+ ca. 0,6 Liter Blähton als unterste Drainageschicht</span>
             </div>
-            <p id="soilAdvice" style="font-size:0.84rem; color:var(--text-muted); margin-top:0.85rem;">
+            <p id="soilAdvice" style="font-size:0.84rem; color:var(--text-muted); margin-top:0.85rem;" data-i18n="soilAdvice">
               Tipp: Lockere den alten Wurzelballen vorsichtig auf und gieße nach dem Umtopfen einmal kräftig an, ohne Staunässe im Untersetzer stehen zu lassen.
             </p>
             <div class="affiliate-note">
-              <strong>Empfehlung (Affiliate · Tag: greenguard21):</strong><br />
-              <a class="affiliate-link" href="https://www.amazon.de/s?k=blaehton+drainage+bio+pflanzenerde&tag=greenguard21" target="_blank" rel="noopener sponsored">
+              <strong data-i18n="affLabel">Empfehlung (Affiliate · Tag: greenguard21):</strong><br />
+              <a class="affiliate-link" href="https://www.amazon.de/s?k=blaehton+drainage+bio+pflanzenerde&tag=greenguard21" target="_blank" rel="noopener sponsored" data-i18n="soilAffLink">
                 Bio-Erde &amp; Blähton bei Amazon prüfen →
               </a>
             </div>
@@ -680,27 +795,27 @@
       </div>
     </section>
 
-    <!-- 4. SCHNELLE ERSTE HILFE -->
+    <!-- 5. ERSTE HILFE -->
     <section id="notfall" class="block">
       <div class="container">
         <div class="section-head">
-          <span class="pill-badge">SCHNELL-CHECK</span>
-          <h2>Erste Hilfe für Balkon &amp; Fensterbank</h2>
-          <p>Die drei häufigsten Probleme – und was sofort Ruhe reinbringt.</p>
+          <span class="pill-badge" data-i18n="sosBadge">SCHNELL-CHECK</span>
+          <h2 data-i18n="sosTitle">Erste Hilfe für Balkon &amp; Fensterbank</h2>
+          <p data-i18n="sosDesc">Die drei häufigsten Probleme – und was sofort Ruhe reinbringt.</p>
         </div>
 
         <div class="sos-grid">
           <article class="sos-card">
-            <h3>🦟 Trauermücken im Topf</h3>
-            <p>Oberste 2–3 cm der Erde antrocknen lassen, Gelbsticker aufstellen und künftig öfter von unten über den Untersetzer gießen.</p>
+            <h3 data-i18n="sos1Title">🦟 Trauermücken im Topf</h3>
+            <p data-i18n="sos1Desc">Oberste 2–3 cm der Erde antrocknen lassen, Gelbsticker aufstellen und künftig öfter von unten über den Untersetzer gießen.</p>
           </article>
           <article class="sos-card">
-            <h3>🍅 Tomatenblätter hängen</h3>
-            <p>Fingerprobe in 4 cm Tiefe: Ist es trocken, morgens oder abends durchdringend gießen. Ist es nass, Staunässe sofort abgießen.</p>
+            <h3 data-i18n="sos2Title">🍅 Tomatenblätter hängen</h3>
+            <p data-i18n="sos2Desc">Fingerprobe in 4 cm Tiefe: Ist es trocken, durchdringend gießen. Ist es nass, Staunässe sofort abgießen.</p>
           </article>
           <article class="sos-card">
-            <h3>🌿 Basilikum wird kahler</h3>
-            <p>Nie einzelne untere Blätter abzupfen – immer direkt über einem Blattpaar kappen, damit sich zwei neue Triebe bilden.</p>
+            <h3 data-i18n="sos3Title">🌿 Basilikum wird kahler</h3>
+            <p data-i18n="sos3Desc">Nie einzelne untere Blätter abzupfen – immer direkt über einem Blattpaar kappen, damit sich zwei neue Triebe bilden.</p>
           </article>
         </div>
       </div>
@@ -709,92 +824,165 @@
 
   <footer>
     <div class="container">
-      <p>GreenGuard · Mehr Ruhe, Wissen &amp; frische Ernte auf <a href="https://www.tiktok.com/@greenguard_official" target="_blank" rel="noopener" style="color:var(--accent-green);">@greenguard_official</a></p>
-      <p style="margin-top:0.35rem; font-size:0.76rem;">Hinweis: Gekennzeichnete Links sind Affiliate-Links (Partner-Tag: greenguard21). Für dich bleibt der Preis gleich.</p>
+      <p>GreenGuard · <a href="https://www.tiktok.com/@greenguard_official" target="_blank" rel="noopener" style="color:var(--accent-green);">@greenguard_official</a></p>
+      <p style="margin-top:0.35rem; font-size:0.76rem;" data-i18n="footerAff">Hinweis: Gekennzeichnete Links sind Affiliate-Links (Partner-Tag: greenguard21). Für dich bleibt der Preis gleich.</p>
     </div>
   </footer>
 
   <script>
-    // Falls deine MP4-Videos auf GitHub in einem Unterordner wie "videos/" liegen, hier anpassen:
+    // Falls deine MP4-Dateien auf GitHub in einem Unterordner wie "videos/" liegen, hier anpassen:
     const VIDEO_BASE_PATH = "";
 
-    // Exakte Dateinamen aus deinem GitHub-Repository
     const LOOPWALL_VIDEOS = [
+      { file: "lv_0_20261123175308.mp4", cat: "rechner", tagDe: "Intro · GreenGuard", tagEn: "Intro · GreenGuard", titleDe: "GreenGuard Tool Überblick", titleEn: "GreenGuard Tool Overview", descDe: "Rechner, Pflege-Loops und Erste Hilfe auf einen Blick.", descEn: "Calculators, care loops, and quick rescue at a glance." },
+      { file: "gemini_generated_video_d7159e47.mp4", cat: "kraeuter", tagDe: "Küche & Aroma", tagEn: "Kitchen & Aroma", titleDe: "Frische Kräuter & Pflege", titleEn: "Fresh Herbs & Care", descDe: "So bleiben Kräuter dauerhaft aromatisch und dicht.", descEn: "Keep kitchen herbs fragrant, lush, and thriving." },
+      { file: "gemini_generated_video_81b696a1.mp4", cat: "kraeuter", tagDe: "Balkon-Oase", tagEn: "Balcony Oasis", titleDe: "Balkon-Garten gestalten", titleEn: "Balcony Garden Setup", descDe: "Kleine Flächen optimal für Duft und Ernte nutzen.", descEn: "Make the most of small spaces for scent and harvest." },
+      { file: "gemini_generated_video_36cff46e.mp4", cat: "rechner", tagDe: "Rechner #1", tagEn: "Calculator #1", titleDe: "Umtopf- & Erd-Rechner", titleEn: "Repotting & Soil Calculator", descDe: "Wann nach ~1 Jahr neue Erde nötig ist und wie viel passt.", descEn: "When soil is depleted after ~1 year and how much you need." },
+      { file: "gemini_generated_video_cfd438c2.mp4", cat: "rechner", tagDe: "Licht & Platz", tagEn: "Light & Spot", titleDe: "Pflanzen richtig platzieren", titleEn: "Where to Place Plants", descDe: "Sonne, Halbschatten und Zugluft richtig abstimmen.", descEn: "Match sunlight, gentle shade, and airflow to each plant." },
+      { file: "gemini_generated_video_7829bffe.mp4", cat: "notfall", tagDe: "Erste Hilfe", tagEn: "Quick Rescue", titleDe: "Tomaten: Hängende Blätter retten", titleEn: "Tomatoes: Drooping Leaves", descDe: "Trockenstress und Staunässe sicher unterscheiden.", descEn: "Tell thirst and overwatering apart and act calmly." },
+      { file: "gemini_generated_video_c9436219.mp4", cat: "notfall", tagDe: "Schädlings-Check", tagEn: "Pest Check", titleDe: "Trauermücken stoppen", titleEn: "Stop Fungus Gnats", descDe: "Oberfläche trockner halten und Ruhe in den Topf bringen.", descEn: "Let top soil dry slightly and restore calm balance." },
+      { file: "gemini_generated_video_8fb27891.mp4", cat: "notfall", tagDe: "Reise-Modus", tagEn: "Travel Mode", titleDe: "Urlaubssitter-Guide", titleEn: "Plant Sitter Guide", descDe: "Pflanzen vor der Reise entspannt vorbereiten.", descEn: "Prepare plants smoothly before heading away." }
+    ];
+
+    const DUO_PROFILES = [
       {
-        file: "lv_0_20261123175308.mp4",
-        category: "rechner",
-        tag: "Intro · GreenGuard",
-        title: "GreenGuard Tool Überblick",
-        desc: "Dein schneller Einstieg in Rechner, Pflege-Loops und Erste Hilfe."
+        id: "parent_child",
+        titleDe: "Mutter / Vater & Kind",
+        titleEn: "Parent & Child",
+        descDe: "Ein lebendiges Vorbild: gemeinsam gießen, beobachten und Natur achten.",
+        descEn: "Lead by example: water together, observe growth, and respect nature.",
+        ritual1De: "<strong>Zusammen pflanzen:</strong> Kinder dürfen Erde einfüllen und den Namen der Pflanze bestimmen.",
+        ritual2De: "<strong>Beim Besuch zeigen:</strong> Stolz zeigen, wie die gemeinsame Pflanze gewachsen ist und gepflegt wird.",
+        ritual3De: "<strong>Werte fürs Leben:</strong> Geduld, Verantwortung und Achtsamkeit gegenüber Lebendigem erleben."
       },
       {
-        file: "gemini_generated_video_d7159e47.mp4",
-        category: "kraeuter",
-        tag: "Küche & Aroma",
-        title: "Frische Kräuter & Pflege",
-        desc: "So bleiben Basilikum, Petersilie & Co. lange aromatisch und dicht."
-      },
-      {
-        file: "gemini_generated_video_81b696a1.mp4",
-        category: "kraeuter",
-        tag: "Balkon-Oase",
-        title: "Balkon-Garten gestalten",
-        desc: "Kleine Flächen optimal nutzen – für Duft, Farbe und eigene Ernte."
-      },
-      {
-        file: "gemini_generated_video_36cff46e.mp4",
-        category: "rechner",
-        tag: "Rechner #1",
-        title: "Umtopf- & Erd-Rechner",
-        desc: "Wann nach ~1 Jahr neue Erde nötig ist und wie viel hineinpasst."
-      },
-      {
-        file: "gemini_generated_video_cfd438c2.mp4",
-        category: "rechner",
-        tag: "Licht & Platz",
-        title: "Pflanzen richtig platzieren",
-        desc: "Sonne, Halbschatten und Zugluft – der ideale Standort pro Pflanze."
-      },
-      {
-        file: "gemini_generated_video_7829bffe.mp4",
-        category: "notfall",
-        tag: "Erste Hilfe",
-        title: "Tomaten: Hängende Blätter retten",
-        desc: "Trockenstress und Staunässe sicher erkennen und schnell lösen."
-      },
-      {
-        file: "gemini_generated_video_c9436219.mp4",
-        category: "notfall",
-        tag: "Schädlings-Check",
-        title: "Trauermücken stoppen",
-        desc: "Einfache Schritte für trocknere Erdoberflächen und Ruhe im Topf."
-      },
-      {
-        file: "gemini_generated_video_8fb27891.mp4",
-        category: "notfall",
-        tag: "Reise-Modus",
-        title: "Urlaubssitter-Guide",
-        desc: "Pflanzen vor der Reise richtig gruppieren und mit Wasser versorgen."
+        id: "friends_family",
+        titleDe: "Freunde, Familie & Bekannte",
+        titleEn: "Friends, Family & Guests",
+        descDe: "Ein verbindendes Symbol für Freundschaft, Vertrauen und gemeinsames Kümmern.",
+        descEn: "A shared symbol of friendship, trust, and caring for something together.",
+        ritual1De: "<strong>Zwei Hände, ein Topf:</strong> Gemeinsam starten und sich bei der Pflege abwechseln.",
+        ritual2De: "<strong>Besuchs-Moment:</strong> Wenn Besuch da ist, kurz gemeinsam schauen, schneiden oder gießen.",
+        ritual3De: "<strong>Bleibende Erinnerung:</strong> Wächst über Wochen und Monate mit eurer Geschichte mit."
       }
     ];
 
-    const loopwallGrid = document.getElementById("loopwallGrid");
+    const SEED_NOTES = {
+      basil_mint: {
+        de: "Tipp zum Samen-Mix: Zwei Sorten im selben Anzuchtgefäß zeigen, wie unterschiedlich schnell Keime aufgehen. Sobald sie kräftig sind, lieber getrennte Töpfe geben, damit kein Kraut das andere verdrängt.",
+        en: "Seed-mix tip: Mixing two seeds shows how differently sprouts emerge. Once established, give each its own pot so neither crowds the other."
+      },
+      sun_marigold: {
+        de: "Tipp zum Samen-Mix: Ein tolles Lern-Experiment für Kinder – beide Samen wachsen nebeneinander im selben Substrat, brauchen aber viel Licht und gleichmäßige Feuchte.",
+        en: "Seed-mix tip: A great learning experiment for kids – both seeds grow side by side in the same mix, needing plenty of light and steady moisture."
+      },
+      tomato_basil: {
+        de: "Tipp zum Samen-Mix: Erst gemeinsam anziehen, später trennen – Tomaten werden groß und durstig, während Basilikum als kompakter Begleiter glänzt.",
+        en: "Seed-mix tip: Start together, then separate – tomatoes grow tall and thirsty, while basil stays compact nearby."
+      }
+    };
 
-    function renderLoopwall(filter = "all") {
-      const list = filter === "all"
-        ? LOOPWALL_VIDEOS
-        : LOOPWALL_VIDEOS.filter(item => item.category === filter);
+    const HERBS_BY_SPOT = {
+      kueche: [
+        { id: "basilikum", name: "Basilikum", aromaDe: "Süß-würzig · Pasta & Pesto", aromaEn: "Sweet-savory · Pasta & Pesto", waterLevel: "high", waterTextDe: "Alle 2–3 Tage", waterTextEn: "Every 2–3 days", soilLiters: 1.8, descDe: "Heller Fensterplatz, immer von unten gießen.", descEn: "Bright windowsill, water from the saucer.", cutDe: "Schnitt-Trick: Über einem Blattpaar kappen.", cutEn: "Cut tip: Trim above a leaf pair." },
+        { id: "schnittlauch", name: "Schnittlauch", aromaDe: "Frisch-mild · Rührei & Quark", aromaEn: "Fresh-mild · Eggs & dips", waterLevel: "high", waterTextDe: "Alle 3 Tage", waterTextEn: "Every 3 days", soilLiters: 1.5, descDe: "Mag gleichmäßig leicht feuchte Erde.", descEn: "Likes evenly lightly moist soil.", cutDe: "Schnitt-Trick: Ca. 3 cm über der Erde schneiden.", cutEn: "Cut tip: Trim ~3 cm above soil." },
+        { id: "petersilie", name: "Petersilie", aromaDe: "Kräftig · Suppen & Saucen", aromaEn: "Rich · Soups & sauces", waterLevel: "high", waterTextDe: "Alle 2–3 Tage", waterTextEn: "Every 2–3 days", soilLiters: 2.0, descDe: "Tieferer Topf für kräftige Wurzeln.", descEn: "Deeper pot for strong roots.", cutDe: "Schnitt-Trick: Äußere Stiele zuerst ernten.", cutEn: "Cut tip: Harvest outer stems first." },
+        { id: "minze", name: "Minze", aromaDe: "Kühl-frisch · Tee & Wasser", aromaEn: "Cool-fresh · Tea & water", waterLevel: "high", waterTextDe: "Alle 2 Tage", waterTextEn: "Every 2 days", soilLiters: 2.2, descDe: "Unbedingt in einem eigenen Topf halten.", descEn: "Keep in its own pot so it stays neat.", cutDe: "Schnitt-Trick: Triebspitzen regelmäßig kürzen.", cutEn: "Cut tip: Pinch tips regularly." }
+      ],
+      balkon: [
+        { id: "rosmarin", name: "Rosmarin", aromaDe: "Mediterran · Kartoffeln & Grill", aromaEn: "Mediterranean · Roasted dishes", waterLevel: "low", waterTextDe: "Alle 5–7 Tage", waterTextEn: "Every 5–7 days", soilLiters: 3.5, descDe: "Viel Sonne und eher trockene Erde.", descEn: "Full sun and slightly drier soil.", cutDe: "Schnitt-Trick: Nur weiche Spitzen schneiden.", cutEn: "Cut tip: Trim soft green tips only." },
+        { id: "thymian", name: "Thymian", aromaDe: "Würzig · Gemüse & Fisch", aromaEn: "Fragrant · Veggies & fish", waterLevel: "low", waterTextDe: "Alle 5–6 Tage", waterTextEn: "Every 5–6 days", soilLiters: 2.6, descDe: "Kompakt und ideal für Balkonkästen.", descEn: "Compact and great for balcony boxes.", cutDe: "Schnitt-Trick: Vor der Blüte einkürzen.", cutEn: "Cut tip: Trim before flowering." },
+        { id: "oregano", name: "Oregano", aromaDe: "Intensiv · Pizza & Pfanne", aromaEn: "Bold · Pizza & skillet", waterLevel: "low", waterTextDe: "Alle 4–5 Tage", waterTextEn: "Every 4–5 days", soilLiters: 2.8, descDe: "Sonne verstärkt das Aroma deutlich.", descEn: "More sun boosts aroma intensity.", cutDe: "Schnitt-Trick: Ganze Triebe handbreit kürzen.", cutEn: "Cut tip: Cut stems a handbreadth up." },
+        { id: "salbei", name: "Salbei", aromaDe: "Warm-herb · Butter & Pasta", aromaEn: "Earthy · Butter & pasta", waterLevel: "low", waterTextDe: "Alle 5–6 Tage", waterTextEn: "Every 5–6 days", soilLiters: 3.2, descDe: "Braucht etwas Luft zwischen den Trieben.", descEn: "Needs airflow around leaves.", cutDe: "Schnitt-Trick: Blätter oder Spitzen ernten.", cutEn: "Cut tip: Harvest leaves or tips." }
+      ]
+    };
 
-      loopwallGrid.innerHTML = list.map(video => `
+    const UI_TEXT = {
+      de: {
+        toggle: "🌐 EN",
+        navLoops: "9:16 Loopwall", navShared: "Gemeinsame Pflanze", navHerbs: "Mini-Kräutergarten", navCalc: "Umtopf-Rechner", navSos: "Erste Hilfe",
+        heroBadge: "Ruhige Pflege · Frische Ernte · @greenguard_official",
+        heroTitle: "Dein grünes Zuhause – einfach, duftend &amp; ohne Rätselraten",
+        heroDesc: "Entdecke 9:16-Video-Loops, starte eine gemeinsame Pflanze mit Familie oder Freunden, baue deinen Mini-Kräutergarten und berechne sofort dein Erd-Volumen.",
+        ctaShared: "Gemeinsame Pflanze starten", ctaLoops: "Video-Loops ansehen",
+        loopBadge: "LOOPWALL TECHNIK · 9:16", loopTitle: "Pflanzenwissen in ruhigen Video-Loops", loopDesc: "Alle Videos laufen stumm im sanften Loop – tippe auf einen Clip, um den Ton einzuschalten.",
+        filterAll: "Alle Videos (8)", filterHerbs: "Kräuter & Balkon", filterCalc: "Umtopfen & Standort", filterSos: "Notfall & Urlaub",
+        sharedBadge: "VERBINDUNG & VORLEBEN", sharedTitle: "Die gemeinsame Pflanze: Zusammen wachsen & achten",
+        sharedDesc: "Für zwei Menschen, Familie, Freunde oder Besuch – gemeinsam pflegen, bewundern und Kindern vorleben, wie wertvoll der achtsame Umgang mit der Natur ist.",
+        seedLabel: "Samen-Experiment (zwei Samen gemischt ausprobieren):",
+        herbBadge: "DER TRAUM JEDES KOCHS", herbTitle: "Dein Mini-Kräutergarten: Küche & Balkon",
+        herbDesc: "Frische Düfte, eigene Ernte beim Kochen und der richtige Schnitt-Trick, damit deine Kräuter immer buschiger nachwachsen.",
+        spotKitchen: "🍳 Fensterbank & Küche", spotBalcony: "☀️ Balkon & Terrasse",
+        blueprintTitle: "Dein persönlicher Bauplan", blueprintHint: "Wähle bis zu 4 Kräuter links aus:",
+        affLabel: "Transparenter Hinweis (Affiliate · Tag: greenguard21):",
+        herbAffText: "Für kräftige Wurzeln empfehlen wir Töpfe mit Abzugsloch, Blähton-Drainage und torffreie Bio-Kräutererde.",
+        herbAffLink: "Passendes Kräuter-Starter-Setup ansehen →",
+        calcBadge: "RECHNER #1 · ERDE & DRAINAGE", calcTitle: "Umtopf- & Erd-Rechner",
+        calcDesc: "Nach rund einem Jahr ist Topferde oft ausgelaugt. Berechne hier sofort Erde und Blähton für deinen neuen Topf.",
+        potDiameterLabel: "Neuer Topfdurchmesser oben (in cm)", potHeightLabel: "Topfhöhe (in cm)", plantTypeLabel: "Pflanzenart",
+        resultTitle: "Dein Ergebnis",
+        soilAdvice: "Tipp: Lockere den alten Wurzelballen vorsichtig auf und gieße nach dem Umtopfen einmal kräftig an, ohne Staunässe im Untersetzer stehen zu lassen.",
+        soilAffLink: "Bio-Erde & Blähton bei Amazon prüfen →",
+        sosBadge: "SCHNELL-CHECK", sosTitle: "Erste Hilfe für Balkon & Fensterbank", sosDesc: "Die drei häufigsten Probleme – und was sofort Ruhe reinbringt.",
+        sos1Title: "🦟 Trauermücken im Topf", sos1Desc: "Oberste 2–3 cm der Erde antrocknen lassen, Gelbsticker aufstellen und künftig öfter von unten gießen.",
+        sos2Title: "🍅 Tomatenblätter hängen", sos2Desc: "Fingerprobe in 4 cm Tiefe: Ist es trocken, durchdringend gießen. Ist es nass, Staunässe abgießen.",
+        sos3Title: "🌿 Basilikum wird kahler", sos3Desc: "Nie einzelne untere Blätter abzupfen – immer direkt über einem Blattpaar kappen.",
+        footerAff: "Hinweis: Gekennzeichnete Links sind Affiliate-Links (Partner-Tag: greenguard21). Für dich bleibt der Preis gleich."
+      },
+      en: {
+        toggle: "🌐 DE",
+        navLoops: "9:16 Loopwall", navShared: "Shared Plant", navHerbs: "Mini Herb Garden", navCalc: "Soil Calculator", navSos: "Quick Rescue",
+        heroBadge: "Calm Care · Fresh Harvest · @greenguard_official",
+        heroTitle: "Your Green Home – Simple, Fragrant &amp; Stress-Free",
+        heroDesc: "Explore 9:16 video loops, start a shared plant with family or friends, build your mini herb garden, and calculate soil volume in seconds.",
+        ctaShared: "Start a Shared Plant", ctaLoops: "Watch Video Loops",
+        loopBadge: "LOOPWALL TECH · 9:16", loopTitle: "Plant Knowledge in Calm Video Loops", loopDesc: "All videos play muted in a gentle loop – tap any clip to turn sound on.",
+        filterAll: "All Videos (8)", filterHerbs: "Herbs & Balcony", filterCalc: "Repotting & Spot", filterSos: "Rescue & Travel",
+        sharedBadge: "CONNECTION & EXAMPLE", sharedTitle: "The Shared Plant: Grow & Care Together",
+        sharedDesc: "For two people, family, friends, or guests – care together, admire growth, and show kids how meaningful mindful nature care is.",
+        seedLabel: "Seed Experiment (try two mixed seeds):",
+        herbBadge: "EVERY COOK'S DREAM", herbTitle: "Your Mini Herb Garden: Kitchen & Balcony",
+        herbDesc: "Fresh aromas, homegrown harvest while cooking, and smart pruning tips so herbs grow fuller.",
+        spotKitchen: "🍳 Windowsill & Kitchen", spotBalcony: "☀️ Balcony & Patio",
+        blueprintTitle: "Your Personal Plan", blueprintHint: "Pick up to 4 herbs on the left:",
+        affLabel: "Transparent Note (Affiliate · Tag: greenguard21):",
+        herbAffText: "For healthy roots, we recommend pots with drainage holes, clay pebbles, and peat-free herb soil.",
+        herbAffLink: "View matching herb starter setup →",
+        calcBadge: "CALCULATOR #1 · SOIL & DRAINAGE", calcTitle: "Repotting & Soil Calculator",
+        calcDesc: "After about a year, potting soil is often depleted. Calculate fresh soil and clay drainage for your pot.",
+        potDiameterLabel: "New top pot diameter (cm)", potHeightLabel: "Pot height (cm)", plantTypeLabel: "Plant type",
+        resultTitle: "Your Result",
+        soilAdvice: "Tip: Gently loosen the root ball, water thoroughly after repotting, and empty excess water from the saucer.",
+        soilAffLink: "Check organic soil & clay pebbles on Amazon →",
+        sosBadge: "QUICK CHECK", sosTitle: "Quick Rescue for Balcony & Windowsill", sosDesc: "The three most common issues – and how to restore calm fast.",
+        sos1Title: "🦟 Fungus Gnats in Soil", sos1Desc: "Let the top 2–3 cm dry out, use yellow sticky traps, and water more often from the bottom.",
+        sos2Title: "🍅 Tomato Leaves Drooping", sos2Desc: "Check 4 cm deep with your finger: water deeply if dry, drain excess water if soggy.",
+        sos3Title: "🌿 Basil Getting Leggy", sos3Desc: "Don't pluck single bottom leaves – always trim just above a leaf pair.",
+        footerAff: "Note: Marked links are affiliate links (Partner tag: greenguard21). Price stays the same for you."
+      }
+    };
+
+    let lang = localStorage.getItem("gg_lang") || "de";
+    let activeFilter = "all";
+    let activeDuo = "parent_child";
+    let activeSpot = "kueche";
+    let selectedHerbIds = ["basilikum", "schnittlauch"];
+
+    function renderLoopwall() {
+      const grid = document.getElementById("loopwallGrid");
+      const items = activeFilter === "all" ? LOOPWALL_VIDEOS : LOOPWALL_VIDEOS.filter(v => v.cat === activeFilter);
+      const soundHint = lang === "en" ? "🔇 Tap for sound" : "🔇 Tippen für Ton";
+
+      grid.innerHTML = items.map(v => `
         <article class="loop-card">
           <div class="video-frame" onclick="toggleVideoSound(this)">
-            <video src="${VIDEO_BASE_PATH}${video.file}" muted loop playsinline preload="metadata"></video>
-            <span class="sound-badge">🔇 Tippen für Ton</span>
+            <video src="${VIDEO_BASE_PATH}${v.file}" muted loop playsinline preload="metadata"></video>
+            <span class="sound-badge">${soundHint}</span>
           </div>
           <div class="loop-body">
-            <span class="loop-tag">${video.tag}</span>
-            <h3>${video.title}</h3>
-            <p>${video.desc}</p>
+            <span class="loop-tag">${lang === "en" ? v.tagEn : v.tagDe}</span>
+            <h3>${lang === "en" ? v.titleEn : v.titleDe}</h3>
+            <p>${lang === "en" ? v.descEn : v.descDe}</p>
           </div>
         </article>
       `).join("");
@@ -803,178 +991,147 @@
         entries.forEach(entry => {
           const vid = entry.target.querySelector("video");
           if (!vid) return;
-          if (entry.isIntersecting) {
-            vid.play().catch(() => {});
-          } else {
-            vid.pause();
-          }
+          if (entry.isIntersecting) vid.play().catch(() => {});
+          else vid.pause();
         });
       }, { threshold: 0.35 });
 
-      document.querySelectorAll(".loop-card").forEach(card => observer.observe(card));
+      document.querySelectorAll(".loop-card").forEach(c => observer.observe(c));
     }
 
-    function toggleVideoSound(frameEl) {
-      const targetVideo = frameEl.querySelector("video");
-      const badge = frameEl.querySelector(".sound-badge");
-      const shouldUnmute = targetVideo.muted;
-
+    function toggleVideoSound(frame) {
+      const vid = frame.querySelector("video");
+      const badge = frame.querySelector(".sound-badge");
+      const unmute = vid.muted;
       document.querySelectorAll(".loop-card video").forEach(v => {
         v.muted = true;
         const b = v.parentElement.querySelector(".sound-badge");
-        if (b) b.textContent = "🔇 Tippen für Ton";
+        if (b) b.textContent = lang === "en" ? "🔇 Tap for sound" : "🔇 Tippen für Ton";
       });
-
-      if (shouldUnmute) {
-        targetVideo.muted = false;
-        targetVideo.play().catch(() => {});
-        badge.textContent = "🔊 Ton aktiv";
+      if (unmute) {
+        vid.muted = false;
+        vid.play().catch(() => {});
+        badge.textContent = lang === "en" ? "🔊 Sound on" : "🔊 Ton aktiv";
       }
     }
+
+    function renderSharedPlant() {
+      const duoBox = document.getElementById("duoOptions");
+      duoBox.innerHTML = DUO_PROFILES.map(d => `
+        <div class="duo-card ${activeDuo === d.id ? "active" : ""}" onclick="selectDuo('${d.id}')">
+          <h4>${lang === "en" ? d.titleEn : d.titleDe}</h4>
+          <p>${lang === "en" ? d.descEn : d.descDe}</p>
+        </div>
+      `).join("");
+
+      const seedKey = document.getElementById("seedExperimentSelect").value;
+      document.getElementById("seedExperimentNote").textContent = SEED_NOTES[seedKey][lang];
+
+      const profile = DUO_PROFILES.find(d => d.id === activeDuo) || DUO_PROFILES[0];
+      document.getElementById("sharedStoryCard").innerHTML = `
+        <h3>${lang === "en" ? profile.titleEn : profile.titleDe}</h3>
+        <ul class="ritual-list">
+          <li>${lang === "en" ? profile.ritual1De.replace("Zusammen pflanzen:", "Plant together:").replace("Zwei Hände, ein Topf:", "Two hands, one pot:") : profile.ritual1De}</li>
+          <li>${lang === "en" ? profile.ritual2De.replace("Beim Besuch zeigen:", "Share with guests:").replace("Besuchs-Moment:", "Guest moment:") : profile.ritual2De}</li>
+          <li>${lang === "en" ? profile.ritual3De.replace("Werte fürs Leben:", "Values for life:").replace("Bleibende Erinnerung:", "Lasting memory:") : profile.ritual3De}</li>
+        </ul>
+      `;
+    }
+
+    function selectDuo(id) {
+      activeDuo = id;
+      renderSharedPlant();
+    }
+
+    function renderHerbs() {
+      const list = HERBS_BY_SPOT[activeSpot];
+      document.getElementById("herbCards").innerHTML = list.map(h => `
+        <div class="herb-card ${selectedHerbIds.includes(h.id) ? "selected" : ""}" onclick="toggleHerb('${h.id}')">
+          <h4>${h.name}</h4>
+          <span class="herb-aroma">${lang === "en" ? h.aromaEn : h.aromaDe}</span>
+          <p>${lang === "en" ? h.descEn : h.descDe}</p>
+          <div class="cut-tip">${lang === "en" ? h.cutEn : h.cutDe}</div>
+        </div>
+      `).join("");
+
+      const chosen = list.filter(h => selectedHerbIds.includes(h.id));
+      document.getElementById("selectedHerbsList").innerHTML = chosen.length
+        ? chosen.map(h => `<li><span>🌿 ${h.name}</span><span>${lang === "en" ? h.waterTextEn : h.waterTextDe}</span></li>`).join("")
+        : `<li><span>${lang === "en" ? "Select up to 4 herbs on the left." : "Wähle links bis zu 4 Kräuter aus."}</span></li>`;
+
+      const totalSoil = chosen.reduce((acc, h) => acc + h.soilLiters, 0).toFixed(1);
+      const totalDrain = (chosen.length * 0.35).toFixed(1);
+      document.getElementById("herbMetrics").innerHTML = `
+        <div class="metric-tile"><strong>~${totalSoil} L</strong>${lang === "en" ? "Herb Soil" : "Bio-Kräutererde"}</div>
+        <div class="metric-tile"><strong>~${totalDrain} L</strong>${lang === "en" ? "Clay Drainage" : "Blähton-Drainage"}</div>
+      `;
+
+      const warn = document.getElementById("companionWarning");
+      if (chosen.some(h => h.id === "minze") && chosen.length > 1) {
+        warn.textContent = lang === "en"
+          ? "Companion check: Mint spreads strongly – keep it in its own pot next to other herbs."
+          : "Nachbarschafts-Check: Minze wächst kräftig – stelle sie in einen eigenen Topf neben die anderen Kräuter.";
+        warn.classList.add("visible");
+      } else {
+        warn.classList.remove("visible");
+      }
+    }
+
+    function toggleHerb(id) {
+      if (selectedHerbIds.includes(id)) selectedHerbIds = selectedHerbIds.filter(x => x !== id);
+      else if (selectedHerbIds.length < 4) selectedHerbIds.push(id);
+      renderHerbs();
+    }
+
+    function updateSoilCalc() {
+      const d = Math.max(8, Number(document.getElementById("potDiameter").value) || 20);
+      const h = Math.max(8, Number(document.getElementById("potHeight").value) || 18);
+      const type = document.getElementById("plantType").value;
+      const drainCm = type === "tomato" ? 3 : type === "indoor" ? 2.5 : 2;
+      const r = (d * 0.9) / 2;
+      const total = (Math.PI * r * r * h) / 1000;
+      const drain = Math.max(0.2, (Math.PI * r * r * drainCm) / 1000);
+      const soil = Math.max(0.5, total - drain);
+
+      if (lang === "en") {
+        document.getElementById("soilResult").textContent = `${soil.toFixed(1)} Liters fresh soil`;
+        document.getElementById("drainageResult").textContent = `+ ~${drain.toFixed(1)} Liters clay drainage at the bottom`;
+      } else {
+        document.getElementById("soilResult").textContent = `${soil.toFixed(1).replace(".", ",")} Liter frische Erde`;
+        document.getElementById("drainageResult").textContent = `+ ca. ${drain.toFixed(1).replace(".", ",")} Liter Blähton als unterste Drainageschicht`;
+      }
+    }
+
+    function setLanguage(nextLang) {
+      lang = nextLang;
+      localStorage.setItem("gg_lang", lang);
+      document.documentElement.lang = lang;
+      const t = UI_TEXT[lang];
+      document.getElementById("langToggle").textContent = t.toggle;
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (t[key] !== undefined) el.innerHTML = t[key];
+      });
+      renderLoopwall();
+      renderSharedPlant();
+      renderHerbs();
+      updateSoilCalc();
+    }
+
+    document.getElementById("langToggle").addEventListener("click", () => {
+      setLanguage(lang === "de" ? "en" : "de");
+    });
 
     document.querySelectorAll("#videoFilters .tab-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         document.querySelectorAll("#videoFilters .tab-btn").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
-        renderLoopwall(btn.dataset.filter);
+        activeFilter = btn.dataset.filter;
+        renderLoopwall();
       });
     });
 
-    // Mini-Kräutergarten Daten inkl. Schnitt-Trick & Wasserbedarf
-    const HERBS_BY_SPOT = {
-      kueche: [
-        {
-          id: "basilikum",
-          name: "Genoveser Basilikum",
-          aroma: "Süß-würzig · Pasta, Tomate & Pesto",
-          waterLevel: "high",
-          waterText: "Alle 2–3 Tage",
-          soilLiters: 1.8,
-          desc: "Heller Fensterplatz ohne kalte Zugluft, immer von unten gießen.",
-          cutTrick: "Schnitt-Trick: Immer direkt über einem Blattpaar kappen – so verzweigt er sich doppelt."
-        },
-        {
-          id: "schnittlauch",
-          name: "Schnittlauch",
-          aroma: "Frisch-mild · Rührei, Quark & Brot",
-          waterLevel: "high",
-          waterText: "Alle 3 Tage",
-          soilLiters: 1.5,
-          desc: "Pflegeleicht, mag gleichmäßig leicht feuchte Erde.",
-          cutTrick: "Schnitt-Trick: Ca. 3 cm über dem Boden schneiden, nie einzelne Spitzen abknipsen."
-        },
-        {
-          id: "petersilie",
-          name: "Glatte Petersilie",
-          aroma: "Kräftig · Suppen, Eintöpfe & Saucen",
-          waterLevel: "high",
-          waterText: "Alle 2–3 Tage",
-          soilLiters: 2.0,
-          desc: "Bildet tiefe Wurzeln – lieber einen etwas höheren Topf wählen.",
-          cutTrick: "Schnitt-Trick: Immer die äußeren Stiele bodennah ernten, das Herz in der Mitte stehen lassen."
-        },
-        {
-          id: "minze",
-          name: "Marokkanische Minze",
-          aroma: "Kühl-frisch · Tee, Wasser & Desserts",
-          waterLevel: "high",
-          waterText: "Alle 2 Tage",
-          soilLiters: 2.2,
-          desc: "Wächst kräftig und braucht einen eigenen Topf für ihre Ausläufer.",
-          cutTrick: "Schnitt-Trick: Triebspitzen regelmäßig kürzen, bevor Blüten entstehen."
-        }
-      ],
-      balkon: [
-        {
-          id: "rosmarin",
-          name: "Rosmarin",
-          aroma: "Mediterran · Ofenkartoffeln & Grillgemüse",
-          waterLevel: "low",
-          waterText: "Alle 5–7 Tage",
-          soilLiters: 3.5,
-          desc: "Liebt volle Sonne, Wärme und durchlässige, eher trockene Erde.",
-          cutTrick: "Schnitt-Trick: Nur die weichen, grünen Triebspitzen schneiden – nicht ins alte Holz."
-        },
-        {
-          id: "thymian",
-          name: "Zitronenthymian",
-          aroma: "Würzig-zitronig · Gemüse, Fisch & Öl",
-          waterLevel: "low",
-          waterText: "Alle 5–6 Tage",
-          soilLiters: 2.6,
-          desc: "Kompakt, duftend und ideal für sonnige Balkonkästen.",
-          cutTrick: "Schnitt-Trick: Vor der Blüte um ein Drittel einkürzen für maximalen Duft."
-        },
-        {
-          id: "oregano",
-          name: "Griechischer Oregano",
-          aroma: "Intensiv · Pizza, Tomatensauce & Pfanne",
-          waterLevel: "low",
-          waterText: "Alle 4–5 Tage",
-          soilLiters: 2.8,
-          desc: "Je sonniger der Platz, desto stärker das Aroma in den Blättern.",
-          cutTrick: "Schnitt-Trick: Ganze Triebe handbreit über der Erde kappen."
-        },
-        {
-          id: "salbei",
-          name: "Gartensalbei",
-          aroma: "Warm-herb · Salbeibutter & Pasta",
-          waterLevel: "low",
-          waterText: "Alle 5–6 Tage",
-          soilLiters: 3.2,
-          desc: "Braucht etwas Luft um die Blätter, damit sie trocken bleiben.",
-          cutTrick: "Schnitt-Trick: Einzelne große Blätter ernten oder Triebspitzen kappen."
-        }
-      ]
-    };
-
-    let activeSpot = "kueche";
-    let selectedHerbIds = ["basilikum", "schnittlauch"];
-
-    function renderHerbStudio() {
-      const herbs = HERBS_BY_SPOT[activeSpot];
-      const herbCardsEl = document.getElementById("herbCards");
-
-      herbCardsEl.innerHTML = herbs.map(herb => `
-        <div class="herb-card ${selectedHerbIds.includes(herb.id) ? "selected" : ""}" onclick="toggleHerbSelection('${herb.id}')">
-          <h4>${herb.name}</h4>
-          <span class="herb-aroma">${herb.aroma}</span>
-          <p>${herb.desc}</p>
-          <div class="cut-tip">${herb.cutTrick}</div>
-        </div>
-      `).join("");
-
-      const chosen = herbs.filter(h => selectedHerbIds.includes(h.id));
-      const listEl = document.getElementById("selectedHerbsList");
-      listEl.innerHTML = chosen.length
-        ? chosen.map(h => `<li><span>🌿 ${h.name}</span><span>${h.waterText}</span></li>`).join("")
-        : `<li><span>Klicke links auf bis zu 4 Kräuter für deinen Bauplan.</span></li>`;
-
-      const totalSoil = chosen.reduce((sum, h) => sum + h.soilLiters, 0).toFixed(1);
-      const totalDrainage = (chosen.length * 0.35).toFixed(1);
-
-      document.getElementById("herbMetrics").innerHTML = `
-        <div class="metric-tile"><strong>~${totalSoil} L</strong>Bio-Kräutererde</div>
-        <div class="metric-tile"><strong>~${totalDrainage} L</strong>Blähton-Drainage</div>
-      `;
-
-      const warnEl = document.getElementById("companionWarning");
-      if (chosen.some(h => h.id === "minze") && chosen.length > 1) {
-        warnEl.textContent = "Nachbarschafts-Check: Minze bildet starke Wurzeln – setze sie in einen eigenen Topf neben deine anderen Kräuter.";
-        warnEl.classList.add("visible");
-      } else {
-        warnEl.classList.remove("visible");
-      }
-    }
-
-    function toggleHerbSelection(id) {
-      if (selectedHerbIds.includes(id)) {
-        selectedHerbIds = selectedHerbIds.filter(item => item !== id);
-      } else if (selectedHerbIds.length < 4) {
-        selectedHerbIds.push(id);
-      }
-      renderHerbStudio();
-    }
+    document.getElementById("seedExperimentSelect").addEventListener("change", renderSharedPlant);
 
     document.querySelectorAll("#spotTabs .tab-btn").forEach(btn => {
       btn.addEventListener("click", () => {
@@ -982,123 +1139,16 @@
         btn.classList.add("active");
         activeSpot = btn.dataset.spot;
         selectedHerbIds = HERBS_BY_SPOT[activeSpot].slice(0, 2).map(h => h.id);
-        renderHerbStudio();
+        renderHerbs();
       });
     });
-
-    // Umtopf- & Erd-Rechner Logik
-    function updateSoilCalculator() {
-      const d = Math.max(8, Number(document.getElementById("potDiameter").value) || 20);
-      const h = Math.max(8, Number(document.getElementById("potHeight").value) || 18);
-      const type = document.getElementById("plantType").value;
-
-      const drainCm = type === "tomato" ? 3 : type === "indoor" ? 2.5 : 2;
-      const radiusCm = (d * 0.9) / 2;
-      const totalLiters = (Math.PI * radiusCm * radiusCm * h) / 1000;
-      const drainLiters = Math.max(0.2, (Math.PI * radiusCm * radiusCm * drainCm) / 1000);
-      const soilLiters = Math.max(0.5, totalLiters - drainLiters);
-
-      document.getElementById("soilResult").textContent = `${soilLiters.toFixed(1).replace(".", ",")} Liter frische Erde`;
-      document.getElementById("drainageResult").textContent = `+ ca. ${drainLiters.toFixed(1).replace(".", ",")} Liter Blähton als unterste Drainageschicht`;
-    }
 
     ["potDiameter", "potHeight", "plantType"].forEach(id => {
-      document.getElementById(id).addEventListener("input", updateSoilCalculator);
-      document.getElementById(id).addEventListener("change", updateSoilCalculator);
+      document.getElementById(id).addEventListener("input", updateSoilCalc);
+      document.getElementById(id).addEventListener("change", updateSoilCalc);
     });
 
-    // Initial starten
-    renderLoopwall("all");
-    renderHerbStudio();
-    updateSoilCalculator();
-        // Initial starten
-    renderLoopwall("all");
-    renderHerbStudio();
-    updateSoilCalculator();
-
-    // --- SPRACHUMSCHALTER DE / EN ---
-    const I18N = {
-      de: {
-        toggleLabel: "🌐 EN",
-        heroBadge: "Ruhige Pflege · Frische Ernte · @greenguard_official",
-        heroTitle: "Dein grünes Zuhause – einfach, duftend &amp; ohne Rätselraten",
-        heroDesc: "Entdecke kompakte 10-Sekunden-Video-Loops, baue dir deinen eigenen Mini-Kräutergarten für Küche und Balkon und berechne in Sekunden dein exaktes Erd- und Drainage-Volumen.",
-        ctaLoops: "Video-Loops ansehen",
-        ctaHerbs: "Kräutergarten planen",
-        loopTitle: "Pflanzenwissen in ruhigen Video-Loops",
-        loopDesc: "Alle Videos laufen stumm im sanften Loop – tippe auf einen Clip, um den Ton einzuschalten.",
-        herbTitle: "Dein Mini-Kräutergarten: Küche &amp; Balkon",
-        herbDesc: "Frische Düfte, eigene Ernte beim Kochen und der richtige Schnitt-Trick, damit deine Kräuter immer buschiger nachwachsen.",
-        calcTitle: "Umtopf- &amp; Erd-Rechner",
-        calcDesc: "Nach rund einem Jahr ist Topferde oft ausgelaugt. Berechne hier sofort Erde und Blähton für deinen neuen Topf.",
-        sosTitle: "Erste Hilfe für Balkon &amp; Fensterbank",
-        sosDesc: "Die drei häufigsten Probleme – und was sofort Ruhe reinbringt."
-      },
-      en: {
-        toggleLabel: "🌐 DE",
-        heroBadge: "Calm Care · Fresh Harvest · @greenguard_official",
-        heroTitle: "Your Green Home – Simple, Fragrant &amp; Stress-Free",
-        heroDesc: "Explore compact 10-second video loops, build your own mini herb garden for kitchen and balcony, and calculate exact soil and drainage volume in seconds.",
-        ctaLoops: "Watch Video Loops",
-        ctaHerbs: "Plan Herb Garden",
-        loopTitle: "Plant Knowledge in Calm Video Loops",
-        loopDesc: "All videos play muted in a gentle loop – tap any clip to turn sound on.",
-        herbTitle: "Your Mini Herb Garden: Kitchen &amp; Balcony",
-        herbDesc: "Fresh aromas, homegrown harvest while cooking, and smart pruning tips so your herbs grow fuller.",
-        calcTitle: "Repotting &amp; Soil Calculator",
-        calcDesc: "After about a year, potting soil is often depleted. Calculate fresh soil and clay drainage for your pot.",
-        sosTitle: "Quick Rescue for Balcony &amp; Windowsill",
-        sosDesc: "The three most common issues – and how to bring calm back fast."
-      }
-    };
-
-    let currentLang = localStorage.getItem("gg_lang") || "de";
-
-    function applyLanguage(lang) {
-      currentLang = lang;
-      localStorage.setItem("gg_lang", lang);
-      document.documentElement.lang = lang;
-
-      const t = I18N[lang];
-      const toggleBtn = document.getElementById("langToggle");
-      if (toggleBtn) toggleBtn.textContent = t.toggleLabel;
-      const heroBadge = document.querySelector(".hero .pill-badge");
-      if (heroBadge) heroBadge.innerHTML = t.heroBadge;
-      const heroH1 = document.querySelector(".hero h1");
-      if (heroH1) heroH1.innerHTML = t.heroTitle;
-      const heroP = document.querySelector(".hero p");
-      if (heroP) heroP.innerHTML = t.heroDesc;
-      const ctaLoops = document.querySelector('.hero-actions a[href="#loopwall"]');
-      if (ctaLoops) ctaLoops.textContent = t.ctaLoops;
-      const ctaHerbs = document.querySelector('.hero-actions a[href="#kraeutergarten"]');
-      if (ctaHerbs) ctaHerbs.textContent = t.ctaHerbs;
-      const loopH2 = document.querySelector("#loopwall .section-head h2");
-      if (loopH2) loopH2.innerHTML = t.loopTitle;
-      const loopP = document.querySelector("#loopwall .section-head p");
-      if (loopP) loopP.innerHTML = t.loopDesc;
-      const herbH2 = document.querySelector("#kraeutergarten .section-head h2");
-      if (herbH2) herbH2.innerHTML = t.herbTitle;
-      const herbP = document.querySelector("#kraeutergarten .section-head p");
-      if (herbP) herbP.innerHTML = t.herbDesc;
-      const calcH2 = document.querySelector("#erdrechner .section-head h2");
-      if (calcH2) calcH2.innerHTML = t.calcTitle;
-      const calcP = document.querySelector("#erdrechner .section-head p");
-      if (calcP) calcP.innerHTML = t.calcDesc;
-      const sosH2 = document.querySelector("#notfall .section-head h2");
-      if (sosH2) sosH2.innerHTML = t.sosTitle;
-      const sosP = document.querySelector("#notfall .section-head p");
-      if (sosP) sosP.innerHTML = t.sosDesc;
-    }
-
-    const langToggleEl = document.getElementById("langToggle");
-    if (langToggleEl) {
-      langToggleEl.addEventListener("click", () => {
-        applyLanguage(currentLang === "de" ? "en" : "de");
-      });
-    }
-
-    applyLanguage(currentLang);
-    
+    setLanguage(lang);
   </script>
 </body>
 </html>
