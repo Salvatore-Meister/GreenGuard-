@@ -89,7 +89,13 @@
       background: var(--accent-green);
       box-shadow: 0 0 12px var(--accent-green);
     }
-
+        <a href="#notfall">Erste Hilfe</a>
+        <a href="https://www.tiktok.com/@greenguard_official" target="_blank" rel="noopener">@greenguard_official</a>
+        <button id="langToggle" class="btn-secondary" type="button" style="padding:0.35rem 0.85rem; font-size:0.82rem;">
+          🌐 EN
+        </button>
+      </nav>
+    
     .nav-links {
       display: flex;
       flex-wrap: wrap;
@@ -991,6 +997,94 @@
     renderLoopwall("all");
     renderHerbStudio();
     updateSoilCalculator();
+        // Initial starten
+    renderLoopwall("all");
+    renderHerbStudio();
+    updateSoilCalculator();
+
+    // --- SPRACHUMSCHALTER DE / EN ---
+    const I18N = {
+      de: {
+        toggleLabel: "🌐 EN",
+        heroBadge: "Ruhige Pflege · Frische Ernte · @greenguard_official",
+        heroTitle: "Dein grünes Zuhause – einfach, duftend &amp; ohne Rätselraten",
+        heroDesc: "Entdecke kompakte 10-Sekunden-Video-Loops, baue dir deinen eigenen Mini-Kräutergarten für Küche und Balkon und berechne in Sekunden dein exaktes Erd- und Drainage-Volumen.",
+        ctaLoops: "Video-Loops ansehen",
+        ctaHerbs: "Kräutergarten planen",
+        loopTitle: "Pflanzenwissen in ruhigen Video-Loops",
+        loopDesc: "Alle Videos laufen stumm im sanften Loop – tippe auf einen Clip, um den Ton einzuschalten.",
+        herbTitle: "Dein Mini-Kräutergarten: Küche &amp; Balkon",
+        herbDesc: "Frische Düfte, eigene Ernte beim Kochen und der richtige Schnitt-Trick, damit deine Kräuter immer buschiger nachwachsen.",
+        calcTitle: "Umtopf- &amp; Erd-Rechner",
+        calcDesc: "Nach rund einem Jahr ist Topferde oft ausgelaugt. Berechne hier sofort Erde und Blähton für deinen neuen Topf.",
+        sosTitle: "Erste Hilfe für Balkon &amp; Fensterbank",
+        sosDesc: "Die drei häufigsten Probleme – und was sofort Ruhe reinbringt."
+      },
+      en: {
+        toggleLabel: "🌐 DE",
+        heroBadge: "Calm Care · Fresh Harvest · @greenguard_official",
+        heroTitle: "Your Green Home – Simple, Fragrant &amp; Stress-Free",
+        heroDesc: "Explore compact 10-second video loops, build your own mini herb garden for kitchen and balcony, and calculate exact soil and drainage volume in seconds.",
+        ctaLoops: "Watch Video Loops",
+        ctaHerbs: "Plan Herb Garden",
+        loopTitle: "Plant Knowledge in Calm Video Loops",
+        loopDesc: "All videos play muted in a gentle loop – tap any clip to turn sound on.",
+        herbTitle: "Your Mini Herb Garden: Kitchen &amp; Balcony",
+        herbDesc: "Fresh aromas, homegrown harvest while cooking, and smart pruning tips so your herbs grow fuller.",
+        calcTitle: "Repotting &amp; Soil Calculator",
+        calcDesc: "After about a year, potting soil is often depleted. Calculate fresh soil and clay drainage for your pot.",
+        sosTitle: "Quick Rescue for Balcony &amp; Windowsill",
+        sosDesc: "The three most common issues – and how to bring calm back fast."
+      }
+    };
+
+    let currentLang = localStorage.getItem("gg_lang") || "de";
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem("gg_lang", lang);
+      document.documentElement.lang = lang;
+
+      const t = I18N[lang];
+      const toggleBtn = document.getElementById("langToggle");
+      if (toggleBtn) toggleBtn.textContent = t.toggleLabel;
+      const heroBadge = document.querySelector(".hero .pill-badge");
+      if (heroBadge) heroBadge.innerHTML = t.heroBadge;
+      const heroH1 = document.querySelector(".hero h1");
+      if (heroH1) heroH1.innerHTML = t.heroTitle;
+      const heroP = document.querySelector(".hero p");
+      if (heroP) heroP.innerHTML = t.heroDesc;
+      const ctaLoops = document.querySelector('.hero-actions a[href="#loopwall"]');
+      if (ctaLoops) ctaLoops.textContent = t.ctaLoops;
+      const ctaHerbs = document.querySelector('.hero-actions a[href="#kraeutergarten"]');
+      if (ctaHerbs) ctaHerbs.textContent = t.ctaHerbs;
+      const loopH2 = document.querySelector("#loopwall .section-head h2");
+      if (loopH2) loopH2.innerHTML = t.loopTitle;
+      const loopP = document.querySelector("#loopwall .section-head p");
+      if (loopP) loopP.innerHTML = t.loopDesc;
+      const herbH2 = document.querySelector("#kraeutergarten .section-head h2");
+      if (herbH2) herbH2.innerHTML = t.herbTitle;
+      const herbP = document.querySelector("#kraeutergarten .section-head p");
+      if (herbP) herbP.innerHTML = t.herbDesc;
+      const calcH2 = document.querySelector("#erdrechner .section-head h2");
+      if (calcH2) calcH2.innerHTML = t.calcTitle;
+      const calcP = document.querySelector("#erdrechner .section-head p");
+      if (calcP) calcP.innerHTML = t.calcDesc;
+      const sosH2 = document.querySelector("#notfall .section-head h2");
+      if (sosH2) sosH2.innerHTML = t.sosTitle;
+      const sosP = document.querySelector("#notfall .section-head p");
+      if (sosP) sosP.innerHTML = t.sosDesc;
+    }
+
+    const langToggleEl = document.getElementById("langToggle");
+    if (langToggleEl) {
+      langToggleEl.addEventListener("click", () => {
+        applyLanguage(currentLang === "de" ? "en" : "de");
+      });
+    }
+
+    applyLanguage(currentLang);
+    
   </script>
 </body>
 </html>
